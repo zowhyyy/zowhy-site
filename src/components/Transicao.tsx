@@ -66,7 +66,6 @@ export function Transicao() {
       <span className="disp cromo cortina-logo">
         <NomeMarca copyright={false} />
       </span>
-      <span className="cortina-linha" />
     </div>
   );
 }
