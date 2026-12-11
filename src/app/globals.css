@@ -2047,3 +2047,24 @@ html[data-cursor="vidro"] :is(input:not([type="checkbox"]):not([type="radio"]):n
 a:hover > .logo .mascara-gotas {
   transform: scaleY(1.7);
 }
+
+/* Na cortina da transição o nome usa o espaçamento do .disp (-0,01em): a máscara acompanha */
+.cortina-logo .mascara-o {
+  margin-left: 0.17em;
+  margin-right: 0.12em;
+}
+/* Enquanto a cortina cobre a tela, as gotas da máscara escorrem devagar */
+.cortina-cobrindo .mascara-gotas {
+  animation: cortina-gotas 1.1s var(--curva) 0.35s both;
+}
+.cortina-descobrindo .mascara-gotas {
+  transform: scaleY(1.7);
+}
+@keyframes cortina-gotas {
+  from {
+    transform: scaleY(1);
+  }
+  to {
+    transform: scaleY(1.7);
+  }
+}

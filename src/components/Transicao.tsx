@@ -2,7 +2,7 @@
 
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { loja } from "@/data/config-loja";
+import { NomeMarca } from "@/components/NomeMarca";
 
 type Fase = "parada" | "cobrindo" | "descobrindo";
 
@@ -63,7 +63,9 @@ export function Transicao() {
 
   return (
     <div className={`cortina cortina-${fase}`} aria-hidden="true">
-      <span className="disp cromo cortina-logo">{loja.nome}</span>
+      <span className="disp cromo cortina-logo">
+        <NomeMarca copyright={false} />
+      </span>
       <span className="cortina-linha" />
     </div>
   );
