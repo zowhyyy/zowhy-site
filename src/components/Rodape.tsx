@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { NomeMarca } from "./NomeMarca";
 import { loja } from "@/data/config-loja";
 import { BotaoEmail } from "./BotaoEmail";
 
@@ -9,7 +10,7 @@ export function Rodape() {
       <div className="mx-auto grid max-w-7xl gap-12 px-4 pt-20 sm:px-6 md:grid-cols-[1.4fr_1fr_1.2fr] lg:px-10">
         <div>
           <p className="logo text-2xl text-white">
-            {loja.nome}
+            <NomeMarca clara copyright={false} />
             <sup className="mono ml-0.5 align-top text-[0.55rem] text-[#c25a6c]">©</sup>
           </p>
           <p className="mt-4 max-w-xs">Brechó online de peças únicas. Enviamos para todo o Brasil.</p>

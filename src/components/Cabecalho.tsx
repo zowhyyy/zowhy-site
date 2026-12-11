@@ -8,6 +8,7 @@ import { Busca } from "./Busca";
 import { IconeConta, IconeFechar, IconeMenu, IconeSacola } from "./Icones";
 import { useSacola } from "./SacolaProvider";
 import { TocadorMusica } from "./TocadorMusica";
+import { NomeMarca } from "./NomeMarca";
 
 const links = [
   { href: "/loja", rotulo: "Loja" },
@@ -23,8 +24,7 @@ export function Logo({ className = "" }: { className?: string }) {
   return (
     <Link href="/" aria-label={`${loja.nome}, início`} className={`flex h-7 w-[7.5rem] shrink-0 items-center sm:w-[9.4rem] ${className}`}>
       <span className="logo text-[1.1rem] sm:text-[1.25rem]">
-        {loja.nome}
-        <sup className="mono ml-0.5 align-top text-[0.5rem] tracking-normal text-vinho">©</sup>
+        <NomeMarca />
       </span>
     </Link>
   );

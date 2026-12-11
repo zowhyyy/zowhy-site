@@ -1,5 +1,6 @@
 "use client";
 
+import { NomeMarca } from "./NomeMarca";
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -185,7 +186,7 @@ function Citacao() {
       <p className="titulo text-[clamp(2.2rem,7cqw,4.2rem)] leading-[1.02]">
         Cada peça existe <span className="text-vinho">uma vez só.</span>
       </p>
-      <span className="logo text-[1.1rem]">{loja.nome}</span>
+      <span className="logo text-[1.1rem]"><NomeMarca copyright={false} /></span>
     </div>
   );
 }
@@ -216,7 +217,7 @@ function Fim({ voltar }: { voltar: () => void }) {
 function Contracapa() {
   return (
     <div className="tom-vinho grao relative grid h-full place-items-center">
-      <span className="logo relative z-[3] text-[1.6rem] text-white">{loja.nome}</span>
+      <span className="logo relative z-[3] text-[1.6rem] text-white"><NomeMarca clara copyright={false} /></span>
     </div>
   );
 }

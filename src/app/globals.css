@@ -2027,3 +2027,23 @@ html[data-cursor="vidro"] :is(input:not([type="checkbox"]):not([type="radio"]):n
 .cursor-vidro.no-texto {
   opacity: 0;
 }
+
+/* máscara no lugar do O: altura do O da Syncopate (+10%), centrada como ele */
+.mascara-o {
+  display: inline-block;
+  height: 0.825em;
+  width: 0.582em;
+  margin-left: 0.06em;
+  margin-right: 0.19em;
+  vertical-align: -0.101em;
+  overflow: visible;
+}
+.mascara-gotas {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  transition: transform 0.6s var(--curva);
+}
+.logo:hover .mascara-gotas,
+a:hover > .logo .mascara-gotas {
+  transform: scaleY(1.7);
+}

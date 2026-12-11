@@ -2,6 +2,7 @@ import Link from "next/link";
 import { loja } from "@/data/config-loja";
 import type { AvisoLoja } from "@/lib/tipos";
 import { IconeInstagram } from "./Icones";
+import { NomeMarca } from "./NomeMarca";
 
 /**
  * Tela que o cliente vê enquanto a loja está fechada pelo painel de ADM
@@ -22,8 +23,7 @@ export function LojaFechada({ aviso }: { aviso: AvisoLoja }) {
       <section className="vidro entrar relative w-full max-w-[40rem] rounded-[32px] px-6 pt-8 pb-8 sm:px-12 sm:pt-12 sm:pb-11">
         <div className="flex items-center justify-between gap-4">
           <p className="logo text-[1.3rem]">
-            {loja.nome}
-            <sup className="mono ml-0.5 align-top text-[0.5rem] tracking-normal text-vinho">©</sup>
+            <NomeMarca />
           </p>
           {/* Selo de vidro com o status do drop: ponto vinho pulsando e um brilho passando */}
           <span className="selo-status vidro mono relative inline-flex shrink-0 items-center gap-2 overflow-hidden whitespace-nowrap rounded-full py-1.5 pr-3 pl-2.5 text-[0.5rem] text-grafite sm:pr-3.5 sm:text-[0.55rem]" aria-hidden="true">
