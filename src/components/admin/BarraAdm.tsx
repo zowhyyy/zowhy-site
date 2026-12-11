@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { sair } from "@/app/admin/acoes";
-import { loja } from "@/data/config-loja";
+import { NomeMarca } from "@/components/NomeMarca";
 
 const links = [
   { href: "/admin", rotulo: "Visão geral" },
@@ -20,7 +20,9 @@ export function BarraAdm() {
       <div className="relative isolate mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-2.5">
         <div className="vidro absolute inset-0 -z-10 rounded-[20px]" aria-hidden="true" />
         <Link href="/admin" className="flex items-baseline gap-2">
-          <span className="logo text-[1.1rem]">{loja.nome}</span>
+          <span className="logo text-[1.1rem]">
+            <NomeMarca copyright={false} />
+          </span>
           <span className="mono rounded-full bg-vinho px-2 py-0.5 text-[0.55rem] text-white">adm</span>
         </Link>
         <nav aria-label="Painel" className="sem-barra order-3 -mx-1 flex w-full gap-1 overflow-x-auto sm:order-none sm:mx-auto sm:w-auto">
